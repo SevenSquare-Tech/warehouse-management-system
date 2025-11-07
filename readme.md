@@ -3,6 +3,8 @@
 A simple **Warehouse Management System** built using **Node.js**, **Express**, and **MongoDB**.  
 This project includes authentication using JWT and secure password handling with bcrypt.
 
+[Here’s the Complete Guide to Build a Vendor Management System in Laravel.](https://www.sevensquaretech.com/develop-vendor-management-system-laravel-source-code)
+
 ---
 
 ## 🚀 Features
