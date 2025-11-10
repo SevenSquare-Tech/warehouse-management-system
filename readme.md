@@ -17,6 +17,7 @@ This project includes authentication using JWT and secure password handling with
 - Automatic server restart using nodemon in development
 
 ---
+[Here's the Complete Guide to Build a Warehouse Management System in NodeJS.](https://www.sevensquaretech.com/warehouse-management-system-nodejs-live-tracking-dispatch-code)
 
 ## 🛠️ Technologies Used
 
